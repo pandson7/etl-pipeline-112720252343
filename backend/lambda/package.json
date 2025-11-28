@@ -1,0 +1,12 @@
+{
+  "name": "etl-lambda-functions",
+  "version": "1.0.0",
+  "description": "Lambda functions for ETL pipeline",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.0.0",
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/client-glue": "^3.0.0",
+    "@aws-sdk/s3-request-presigner": "^3.0.0"
+  }
+}
